@@ -1,4 +1,4 @@
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://taskmanager-xzh4.onrender.com";
 const token = localStorage.getItem("token");
 
 // 🔐 Protect pages
@@ -142,7 +142,7 @@ async function toggleTask(id, completed) {
 // 🔄 Load tasks on dashboard
 if (window.location.pathname.endsWith("dashboard.html")) {
   getTasks();
-}const API_URL = "http://localhost:5000/api";
+}const API_URL = "https://taskmanager-xzh4.onrender.com/api/login";
 const token = localStorage.getItem("token");
 
 // 🔐 Protect pages
